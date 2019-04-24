@@ -1,1 +1,7 @@
-Welcome to the fsp wiki!
+Welcome to the (name of project) wiki!
+
+
+# (Name of Project) Design Documents
+[Name of Project Live]()
+
++ [Schema](schema)
