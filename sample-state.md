@@ -157,6 +157,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 2785 }
+  session: { currentUserId: 2785 },
+  currentSong: {songId: 465}
 }
 ```
