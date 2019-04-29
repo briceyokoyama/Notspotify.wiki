@@ -36,12 +36,11 @@ The following routes, defined in `App`, will render components right of `SideNav
   + `BrowseIndex`
 + `/browse/discover`
   + `BrowseIndex`
-### Playlist
+### Playlist, Album, Artist
 + `/playlist/:playlistId`
   + `PlaylistItem`
 + `/album/:albumId`
   + `PlaylistItem`
-### Artist
 + `/artist/:artistId`
   + `ArtistItem`
 ### User
