@@ -16,6 +16,10 @@ The following routes, defined in `App`, will render components right of `SideNav
   + `SessionForm`
 + `/browse/featured`
   + 'BrowseIndex'
++ `/browse/genres`
+  + 'BrowseIndex'
++ `/browse/discover`
+  + 'BrowseIndex'
 + `/playlist/:playlistId`
   + 'PlaylistIndex'
 + `/artist/:artistId`
