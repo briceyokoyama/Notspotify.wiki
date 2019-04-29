@@ -17,16 +17,16 @@ The following routes, defined in `App`, will render components right of `SideNav
 + `/search`
   + `SearchBar`
 + `/browse/featured`
-  + 'BrowseIndex'
+  + `BrowseIndex`
 + `/browse/genres`
-  + 'BrowseIndex'
+  + `BrowseIndex`
 + `/browse/discover`
-  + 'BrowseIndex'
+  + `BrowseIndex`
 + `/playlist/:playlistId`
-  + 'PlaylistIndex'
+  + `PlaylistIndex`
 + `/artist/:artistId`
-  + 'AlbumsIndex'
+  + `AlbumsIndex`
 + `/album/:albumId`
-  + 'PlaylistIndex'
+  + `PlaylistIndex`
 + `/settings/:accountId`
-  + 'AccountItem'
+  + `AccountItem`
