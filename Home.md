@@ -1,8 +1,8 @@
-Welcome to the (name of project) wiki!
+Welcome to the Notspotify wiki!
 
 
-# (Name of Project) Design Documents
-[Name of Project Live]()
+# Notspotify Design Documents
+[Notspotify Live]()
 
 + [Schema](schema)
 + [Sample State](sample-state)
