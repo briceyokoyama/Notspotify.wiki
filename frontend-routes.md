@@ -16,6 +16,18 @@ The following routes, defined in `App`, will render components right of `SideNav
   + `SessionForm`
 + `/search`
   + `SearchBar`
++ `/search/results`
+  + `SearchBar`
+  + `ResultIndex`
++ `/search/artists`
+  + `SearchBar`
+  + `ResultIndex`
++ `/search/albums`
+  + `SearchBar`
+  + `ResultIndex`
++ `/search/songs`
+  + `SearchBar`
+  + `PlaylistItem`
 + `/browse/featured`
   + `BrowseIndex`
 + `/browse/genres`
@@ -23,10 +35,10 @@ The following routes, defined in `App`, will render components right of `SideNav
 + `/browse/discover`
   + `BrowseIndex`
 + `/playlist/:playlistId`
-  + `PlaylistIndex`
+  + `PlaylistItem`
 + `/artist/:artistId`
-  + `AlbumsIndex`
+  + `AlbumsItem`
 + `/album/:albumId`
-  + `PlaylistIndex`
+  + `PlaylistItem`
 + `/settings/:accountId`
   + `AccountItem`
