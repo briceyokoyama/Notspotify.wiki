@@ -14,6 +14,8 @@ The following routes, defined in `App`, will render components right of `SideNav
   + `SessionForm`
 + `/signup`
   + `SessionForm`
++ `/search`
+  + `SearchBar`
 + `/browse/featured`
   + 'BrowseIndex'
 + `/browse/genres`
