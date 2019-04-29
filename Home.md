@@ -4,6 +4,7 @@ Welcome to the Notspotify wiki!
 # Notspotify Design Documents
 [Notspotify Live]()
 
++ [MVP List](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Front End Routes](frontend-routes)
