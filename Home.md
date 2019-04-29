@@ -6,4 +6,4 @@ Welcome to the (name of project) wiki!
 
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Front End Routes](front-end-routes)
++ [Front End Routes](frontend-routes)
