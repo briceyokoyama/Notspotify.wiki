@@ -8,7 +8,7 @@ The components are organized as follows:
 
 The following routes, defined in `App`, will render components right of `SideNavBar` and above `NowPlayingBar`.
 
-+ `/` (logged_out)
++ `/`
   + `Splash`
 + `/login`
   + `SessionForm`
