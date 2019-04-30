@@ -7,7 +7,6 @@
 | `name`            | string    | not null                  |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
-| `img_url`         | string    | not null                  |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -22,7 +21,6 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `artist_name`        | string    | not null, indexed, unique      |
-| `img_url`            | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -34,7 +32,6 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null, indexed              |         
 | `artist_id`       | integer   | not null, indexed, foreign key |         
-| `img_url`         | string    | not null                       |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
