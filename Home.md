@@ -2,7 +2,7 @@ Welcome to the Notspotify wiki!
 
 
 # Notspotify Design Documents
-[Notspotify Live]()
+[Notspotify Live](https://not-spotify.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
