@@ -24,15 +24,15 @@
     artists: {
       289: {
         id: 289,
-        artistName: "070 Shake",
+        name: "070 Shake",
       },
       120: {
         id: 120
-        artistName: "Four Tet"
+        name: "Four Tet"
       },
       684: {
         id: 684
-        artistName: "Steve Lacy"
+        name: "Steve Lacy"
       }
     },
     albums: {
